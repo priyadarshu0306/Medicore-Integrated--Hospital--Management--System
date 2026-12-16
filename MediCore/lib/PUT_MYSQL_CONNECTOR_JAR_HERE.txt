@@ -1,0 +1,4 @@
+Download "mysql-connector-j-8.x.x.jar" (Platform Independent, ZIP) from:
+https://dev.mysql.com/downloads/connector/j/
+Extract it and copy the .jar file into this lib folder, then add it to the Eclipse Build Path
+(see README.md, Step 4).
